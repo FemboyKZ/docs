@@ -11,7 +11,7 @@
     "preview": "npx vitepress preview docs"
   },
   "dependencies": {
-    "vue": "^3.5.45"
+    "vue": "^3.5.46"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
