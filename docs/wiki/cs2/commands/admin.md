@@ -16,9 +16,9 @@ Usage of commands:
 
 In chat with `!` or `/` in front of command. Example: "!give"
 
-In console with the `css_` prefix. Example: "css_give"
+In console with the `mm_` prefix. Example: "css_give"
 
-You can bind keys to all the commands. Example: "bind key css_give"
+You can bind keys to all the commands. Example: "bind key mmgive"
 :::
 
 ::: info
@@ -29,4 +29,4 @@ Parameters in `[]` are optional.
 @css/ shows required perms to use command. See Perms in [Admin Groups](/wiki/fkz/servers/perms)
 :::
 
-[Plugin](https://github.com/daffyyyy/CS2-SimpleAdmin)
+[Plugin](https://github.com/FemboyKZ/mm-cs2admin)

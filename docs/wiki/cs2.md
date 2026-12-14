@@ -32,7 +32,7 @@ Usage of CS2 commands:
 
 In chat without with `!` or `/` in front of command.
 
-In console with the `kz_`, `css_` or `mm_` prefix. (Depends on command.)
+In console with the `kz_` or `mm_` prefix. (Depends on command.)
 
 You can bind keys to all the commands. Example: "bind key kz_cp"
 :::

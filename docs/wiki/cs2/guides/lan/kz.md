@@ -30,17 +30,3 @@ A plugin for Metamod: Source that adds KZ functionality to the server.
 1. Open up [SQLMM's Releases](https://github.com/zer0k-z/sql_mm/releases) and download the latest release for your operating system (Windows/Linux).
 
 2. Extract the `ZIP`(Windows) or `tar.gz`(Linux) file, then drag the `addons` folder into the `\csgo\` folder.
-
-### Language Support (Optional)
-
-1. Open [GetClientCvarValue's Releases](https://github.com/komashchenko/ClientCvarValue/releases) and download the latest release for your operating system (Windows/Linux).
-
-2. Extract the `ZIP` file, then drag the `addons` and `cfg` folders into the `\csgo\` folder.
-
-## CounterStrikeSharp
-
-If you wish to use CS# alongside CS2KZ-Metamod:
-
-1. Open `\csgo\addons\metamod\metaplugins.ini` in a text editor.
-
-2. Add `addons/cs2kz/bin/linuxsteamrt64/cs2kz` to the bottom of the file on a new row, and save the file.

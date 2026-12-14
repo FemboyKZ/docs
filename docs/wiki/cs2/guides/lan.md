@@ -24,7 +24,6 @@ For the Server:
 - [Metamod: Source (Dev 2.0x)](https://www.sourcemm.net/downloads.php/?branch=master)
 - [cs2kz-metamod (WIP)](https://github.com/KZGlobalTeam/cs2kz-metamod)
 - [MultiAddonManager](https://github.com/Source2ZE/MultiAddonManager)
-- [GetClientCvarValue](https://github.com/komashchenko/ClientCvarValue)
 
 Misc:
 

@@ -19,7 +19,7 @@ Usage of commands:
 
 In chat with `!` or `/` in front of command. Example: "!cp"
 
-In console with the `kz_`, `css_` or `mm_` prefix. (Depends on command.) Example: "kz_cp"
+In console with the `kz_` or `mm_` prefix. (Depends on command.) Example: "kz_cp"
 
 You can bind keys to all the commands. Example: "bind key kz_cp"
 :::
