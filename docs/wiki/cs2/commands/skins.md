@@ -25,8 +25,8 @@ You can bind keys to all the commands. Example: "bind key mm_knife"
 
 ## Commands
 
-|    Command    |     Usage (Chat)      | Usage (Console) | Info                                     | Needed Permissions | Cooldown |
-| :-----------: | :-------------------: | :-------------: | :--------------------------------------- | :----------------: | :------: |
-| **mm_knife**  |  `!knife` / `/knife`  |   `mm_knife`    | Opens menu for choosing knife.           |         -          |    -     |
-| **mm_gloves** | `!gloves` / `/gloves` |   `mm_gloves`   | Opens menu for choosing gloves.          |         -          |    -     |
-|   **mm_ws**   |     `!ws` / `/ws`     |     `mm_ws`     | Opens menu for choosing skins.           |         -          |    -     |
+|    Command    |     Usage (Chat)      | Usage (Console) | Info                            | Needed Permissions | Cooldown |
+| :-----------: | :-------------------: | :-------------: | :------------------------------ | :----------------: | :------: |
+| **mm_knife**  |  `!knife` / `/knife`  |   `mm_knife`    | Opens menu for choosing knife.  |         -          |    -     |
+| **mm_gloves** | `!gloves` / `/gloves` |   `mm_gloves`   | Opens menu for choosing gloves. |         -          |    -     |
+|   **mm_ws**   |     `!ws` / `/ws`     |     `mm_ws`     | Opens menu for choosing skins.  |         -          |    -     |
